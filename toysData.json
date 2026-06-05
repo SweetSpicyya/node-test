@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "toy": "robot"
+  },
+  {
+    "id": 2,
+    "toy": "doll"
+  },
+  {
+    "id": 3,
+    "toy": "rego"
+  },
+  {
+    "id": 4,
+    "toy": "block"
+  },
+  {
+    "id": 5,
+    "toy": "block"
+  }
+]
